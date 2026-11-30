@@ -1,4 +1,7 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-ozfish_data.zip
+
+# Dataset archives and the full extracted crops (~3 GB) — kept locally, never committed
+*.zip
+ozfish_data/crops/

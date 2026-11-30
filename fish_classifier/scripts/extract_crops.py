@@ -6,7 +6,7 @@ This script writes it as <name>.png so the names match crop_metadata.csv.
 Re-running it skips files that are already extracted.
 
 Usage:
-    python scripts/extract_crops.py crops-zip.zip ozfish_data/crops
+    python fish_classifier/scripts/extract_crops.py fish_classifier/data/crops-zip.zip fish_classifier/data/crops
 """
 import re
 import shutil

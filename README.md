@@ -2,32 +2,33 @@
 
 ENSF 519 Group 12: fish species classification on the OzFish dataset. We compare a custom CNN trained from scratch with an ImageNet-pretrained ResNet-18.
 
+## Repo layout
+
+```
+dataset_validation/          # early testing: checking the dataset could support the proposal
+  ozfish_dataset_validation.ipynb
+  test.ipynb
+  ozfish_data/               # 91-image sample + metadata CSVs
+fish_classifier/             # the actual project
+  scripts/extract_crops.py
+  data/
+    crop_metadata.csv        # uid, file_name, family, genus, species
+    frame_metadata.csv       # bounding boxes in the source frames
+    crops/                   # all 80,823 crops (local only, git-ignored)
+```
+
 ## Data setup
 
-The full set of crops (80,823 images, about 3.2 GB) is not stored in this repo. `.gitignore` excludes `*.zip` and `ozfish_data/crops/`. Each person sets it up locally:
+The full set of crops (80,823 images, about 3.2 GB) is not stored in this repo. `.gitignore` excludes every `*.zip` file and any folder named `crops/`. Each person sets it up locally:
 
-1. Download the crops from the Pawsey Data Portal: https://storage.pawsey.org.au/public/m/FDFML/crops (linked from https://github.com/open-AIMS/ozfish). Save the zip in the project root.
-2. Extract it with the original file names:
+1. Download the crops from the Pawsey Data Portal: https://storage.pawsey.org.au/public/m/FDFML/crops (linked from https://github.com/open-AIMS/ozfish). Save the zip in `fish_classifier/data/`.
+2. From the repo root, extract it with the original file names:
 
    ```
-   python scripts/extract_crops.py crops-zip.zip ozfish_data/crops
+   python fish_classifier/scripts/extract_crops.py fish_classifier/data/crops-zip.zip fish_classifier/data/crops
    ```
 
-   The portal adds a counter (`-1-1`, `-2-1`, ...) to the end of every filename. The script removes it so the names match `ozfish_data/crop_metadata.csv`. Don't extract the zip by hand.
-
-The resulting layout:
-
-```
-ozfish_data/
-  crop_metadata.csv     # uid, file_name, family, genus, species (in repo)
-  frame_metadata.csv    # bounding boxes in the source frames (in repo)
-  *.png                 # 91-image sample (in repo)
-  crops/                # all 80,823 crops (local only, git-ignored)
-```
-
-## Notebooks
-
-- `ozfish_dataset_validation.ipynb` checks that the dataset supports the proposal: schema, image integrity, class counts, a split grouped by source video, preprocessing, and a model smoke test.
+   The portal adds a counter (`-1-1`, `-2-1`, ...) to the end of every filename. The script removes it so the names match `crop_metadata.csv`. Don't extract the zip by hand.
 
 ## Dataset credit
 

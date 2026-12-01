@@ -17,6 +17,12 @@ fish_classifier/             # the actual project
     crops/                   # all 80,823 crops (local only, git-ignored)
 ```
 
+The complete implementation, executed findings notebook, setup instructions,
+and attribution record are documented in
+[`fish_classifier/README.md`](fish_classifier/README.md). The primary report
+artifact is
+[`fish_classifier/notebooks/final_project_findings.ipynb`](fish_classifier/notebooks/final_project_findings.ipynb).
+
 ## Data setup
 
 The full set of crops (80,823 images, about 3.2 GB) is not stored in this repo. `.gitignore` excludes every `*.zip` file and any folder named `crops/`. Each person sets it up locally:

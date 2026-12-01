@@ -1,0 +1,10 @@
+{
+  "seed": 519,
+  "min_images_per_class": 1000,
+  "min_deployments_per_class": 20,
+  "split_ratios": [0.70, 0.15, 0.15],
+  "split_search_trials": 512,
+  "image_size": 224,
+  "expected_selected_classes": 15,
+  "expected_selected_rows": 30061
+}

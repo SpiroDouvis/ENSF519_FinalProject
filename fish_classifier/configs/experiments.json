@@ -1,0 +1,23 @@
+{
+  "seeds": [519, 1529, 2519],
+  "batch_size": 128,
+  "num_workers": 2,
+  "max_epochs": 15,
+  "patience": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "resnet_head_epochs": 3,
+  "resnet_finetune_epochs": 10,
+  "resnet_head_lr": 0.001,
+  "resnet_backbone_lr": 0.0001,
+  "experiments": [
+    "custom_cnn_unweighted",
+    "resnet18_unweighted",
+    "resnet18_weighted_ce",
+    "resnet18_weighted_sampler"
+  ],
+  "single_seed_ablations": [
+    "resnet18_no_augmentation",
+    "resnet18_grayscale"
+  ]
+}

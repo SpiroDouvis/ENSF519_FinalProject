@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+ozfish_data.zip
+ENSF519_FinalProject_colab.zip
+OzFish_full_crops.zip
+archives/*.zip
+archives/*.tar.gz
+.pytest_cache/
+.tmp/
+*.py[cod]
+
+# Generated experiment artifacts (directory placeholders are kept).
+checkpoints/*
+!checkpoints/.gitkeep
+results/runs/*
+!results/runs/.gitkeep
+results/runs_fast_dev/
+figures/generated/*
+!figures/generated/.gitkeep
+
+# Full OzFish crops and generated manifests are too large/noisy for Git.
+data/raw/
+data/crops/
+data/manifests/

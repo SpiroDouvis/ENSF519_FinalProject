@@ -20,10 +20,8 @@ multi-seed tracking, and richer evaluation.
 ## AI tools
 
 OpenAI Codex was used to help plan the experiment, scaffold and review code,
-create the findings notebook structure, and draft documentation. Team members
-remain responsible for verifying the code, running the experiments, interpreting
+create the findings notebook structure, and draft documentation. 
+Claude (Anthropic) was used to draft the report from the repository and the executed notebook. 
+Team members remain responsible for verifying the code, running the experiments, interpreting
 the results, checking all generated claims, and reporting their own work in the
-contribution statement and individual reflections.
-
-Update this declaration before submission so it accurately reflects every
-external resource and AI-assisted task used by the group.
+contribution statement and individual reflections. 

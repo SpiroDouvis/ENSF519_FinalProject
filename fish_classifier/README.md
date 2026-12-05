@@ -103,6 +103,23 @@ Training configurations, histories, predictions, metrics, and checkpoints are
 written to uniquely named run directories. The final notebook tables are built
 from those files rather than manually entered numbers.
 
+### Downloading the completed runs
+
+The complete report artifacts are available as
+[`ENSF519_FinalProject_outputs.zip`](https://github.com/SpiroDouvis/ENSF519_FinalProject/releases/latest)
+on the repository's latest GitHub Release. The archive contains the 14 run
+directories reported in the notebook, including each `checkpoint.pt`, as well
+as the manifests, figures, and aggregate result tables. Its SHA-256 checksum is:
+
+```text
+BE0B1FFCD90D23D69A5082AE47221DC8AEEF72625FE9A0C80634EFED82770411
+```
+
+After extraction, copy `ENSF519_FinalProject_outputs/results/runs/` to this
+project's `results/runs/` directory to let the notebook reuse the cached runs.
+The two single-seed ablations contain validation artifacts only; the 12
+principal runs also contain their locked test evaluations.
+
 See [`CODE_AND_NOTEBOOK_PLAN.md`](CODE_AND_NOTEBOOK_PLAN.md) for the experimental
 rationale and rubric mapping.
 

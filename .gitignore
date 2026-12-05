@@ -5,3 +5,6 @@ __pycache__/
 # Dataset archives and the full extracted crops (~3 GB) — kept locally, never committed
 *.zip
 crops/
+
+# Generated Colab/Drive outputs are distributed as a GitHub Release asset.
+ENSF519_FinalProject_outputs*/

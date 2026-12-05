@@ -22,6 +22,19 @@ and attribution record are documented in
 artifact is
 [`fish_classifier/notebooks/final_project_findings.ipynb`](fish_classifier/notebooks/final_project_findings.ipynb).
 
+## Trained checkpoints and results
+
+Generated experiment artifacts are distributed separately from the Git history
+so the repository remains quick to clone. Download
+[`ENSF519_FinalProject_outputs.zip`](https://github.com/SpiroDouvis/ENSF519_FinalProject/releases/latest)
+from the latest GitHub Release. The archive contains all 14 trained checkpoints,
+run configurations, histories, validation and test predictions, per-class
+metrics, split manifests, and generated figures.
+
+To reuse the cached runs locally, copy the archive's `results/runs/` directory
+to `fish_classifier/results/runs/`. These generated files are intentionally
+Git-ignored.
+
 ## Data setup
 
 The full set of crops (80,823 images, about 3.2 GB) is not stored in this repo. `.gitignore` excludes every `*.zip` file and any folder named `crops/`. Each person sets it up locally:

@@ -35,6 +35,8 @@ RUNTIME_ONLY_CONFIG_KEYS = {"num_workers"}
 
 
 def load_manifests(manifests_dir: str | Path) -> dict[str, pd.DataFrame]:
+    """Load the saved train, val, and test split manifest CSVs from disk."""
+
     manifests_dir = Path(manifests_dir)
     return {
         split: pd.read_csv(manifests_dir / f"{split}.csv")

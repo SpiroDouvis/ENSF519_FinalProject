@@ -338,6 +338,8 @@ def make_loader(
 
 
 def manifest_columns() -> list[str]:
+    """Return the canonical column ordering saved in train/val/test split manifests."""
+
     return [
         "file_name",
         "relative_path",

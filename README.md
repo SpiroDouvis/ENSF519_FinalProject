@@ -7,7 +7,6 @@ ENSF 519 Group 12: fish species classification on the OzFish dataset. We compare
 ```
 dataset_validation/          # early testing: checking the dataset could support the proposal
   ozfish_dataset_validation.ipynb
-  test.ipynb
   ozfish_data/               # 91-image sample + metadata CSVs
 fish_classifier/             # the actual project
   scripts/extract_crops.py

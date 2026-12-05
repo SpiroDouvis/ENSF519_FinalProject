@@ -8,6 +8,8 @@ from torchvision import models
 
 
 class ConvBlock(nn.Sequential):
+    """Convolution, batch normalization, ReLU, and 2x2 max-pooling block."""
+
     def __init__(self, in_channels: int, out_channels: int):
         super().__init__(
             nn.Conv2d(in_channels, out_channels, kernel_size=3, padding=1, bias=False),
@@ -49,6 +51,8 @@ def build_resnet18(num_classes: int, pretrained: bool = True) -> nn.Module:
 
 
 def freeze_resnet_backbone(model: nn.Module) -> None:
+    """Freeze all ResNet parameters except the final classification head."""
+
     for parameter in model.parameters():
         parameter.requires_grad = False
     for parameter in model.fc.parameters():
@@ -56,6 +60,8 @@ def freeze_resnet_backbone(model: nn.Module) -> None:
 
 
 def unfreeze_resnet_layer4(model: nn.Module) -> None:
+    """Unfreeze the final residual block (layer4) and classification head for stage-2 fine-tuning."""
+
     for parameter in model.layer4.parameters():
         parameter.requires_grad = True
     for parameter in model.fc.parameters():
@@ -63,6 +69,8 @@ def unfreeze_resnet_layer4(model: nn.Module) -> None:
 
 
 def parameter_counts(model: nn.Module) -> dict[str, int]:
+    """Return total and currently trainable parameter counts for a PyTorch model."""
+
     return {
         "total_parameters": sum(parameter.numel() for parameter in model.parameters()),
         "trainable_parameters": sum(

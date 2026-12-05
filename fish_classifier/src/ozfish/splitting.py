@@ -144,6 +144,8 @@ def assert_split_integrity(rows: pd.DataFrame) -> dict[str, object]:
 
 
 def file_sha256(path: Path, chunk_size: int = 1024 * 1024) -> str:
+    """Compute the SHA-256 hex digest of a file for exact cross-split duplicate checks."""
+
     digest = hashlib.sha256()
     with path.open("rb") as stream:
         while chunk := stream.read(chunk_size):
